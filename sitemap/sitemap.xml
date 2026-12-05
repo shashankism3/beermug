@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://amritbharatexpress.com/</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>1.00</priority></url>
-  <url><loc>https://amritbharatexpress.com/index.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.90</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.90</priority></url>
+  <url><loc>https://amritbharatexpress.com/</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>1.00</priority></url>
+  <url><loc>https://amritbharatexpress.com/index.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.90</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.90</priority></url>
   <url><loc>https://amritbharatexpress.com/about.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.50</priority></url>
   <url><loc>https://amritbharatexpress.com/contact.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.50</priority></url>
   <url><loc>https://amritbharatexpress.com/privacy-policy.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.50</priority></url>
@@ -10,10 +10,6 @@
   <url><loc>https://amritbharatexpress.com/trains/11016-saharsa-mumbai-ltt-amrit-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/11031-panvel-alipurduar-amrit-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/11032-alipurduar-panvel-amrit-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/12309-patna-new-delhi-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/12310-new-delhi-patna-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/12413-ajmer-delhi-sarai-rohilla-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/12414-delhi-sarai-rohilla-ajmer-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/12461-jodhpur-sabarmati-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/12462-sabarmati-jodhpur-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/13065-howrah-anand-vihar-terminal-amrit-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
@@ -192,8 +188,6 @@
   <url><loc>https://amritbharatexpress.com/trains/22496-delhi-sarai-rohilla-bikaner-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22499-deoghar-varanasi-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22500-varanasi-deoghar-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/22501-kamakhya-howrah-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/22502-howrah-kamakhya-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22503-firozpur-cantt-delhi-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22504-delhi-firozpur-cantt-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22505-banaras-khajuraho-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
@@ -206,8 +200,6 @@
   <url><loc>https://amritbharatexpress.com/trains/22590-hadapsar-pune-banaras-amrit-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22895-howrah-puri-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22896-puri-howrah-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/22901-bandra-terminus-mumbai-ahmedabad-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
-  <url><loc>https://amritbharatexpress.com/trains/22902-ahmedabad-bandra-terminus-mumbai-vande-bharat-sleeper-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22925-ahmedabad-okha-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22926-okha-ahmedabad-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/22961-mumbai-central-ahmedabad-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
@@ -228,4 +220,10 @@
   <url><loc>https://amritbharatexpress.com/trains/26652-ernakulam-ksr-bengaluru-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/26901-sabarmati-veraval-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
   <url><loc>https://amritbharatexpress.com/trains/26902-veraval-sabarmati-vande-bharat-express.html</loc><lastmod>2026-11-25T20:39:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27421-varanasi-new-delhi-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27422-new-delhi-varanasi-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27575-howrah-kamakhya-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27576-kamakhya-howrah-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27651-mumbai-csmt-smvt-bengaluru-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
+  <url><loc>https://amritbharatexpress.com/trains/27652-smvt-bengaluru-mumbai-csmt-vande-bharat-sleeper-express.html</loc><lastmod>2026-12-06T04:05:00+05:30</lastmod><priority>0.80</priority></url>
 </urlset>
