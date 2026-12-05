@@ -1,9 +1,8 @@
-main { 
- 
-  width:100%;  
-  padding: 0.5 rem;
+main {
+  width: 100%;
+  padding: 0.5rem;
 }
-	
+
 .breadcrumb {
   align-self: flex-start;
   display: flex;
@@ -31,7 +30,6 @@ main {
 .breadcrumb a:hover {
   background-color: rgba(59, 130, 246, 0.1);
 }
-
 
 @media (max-width: 800px) {
   .breadcrumb {
