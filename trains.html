@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Complete directory of all 70 Amrit Bharat Express trains, Vande Bharat Sleeper trains, and Vande Bharat Express trains in India with train numbers, routes, and launch dates." />
+  <meta name="description" content="Complete tabular directory of all 220 Indian Railways trains on AmritBharatExpress.com — 70 Amrit Bharat Express, 6 Vande Bharat Sleeper, and 144 Vande Bharat Express trains with train numbers, routes, and launch dates." />
+  <link rel="canonical" href="https://amritbharatexpress.com/trains.html" />
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="All Amrit Bharat, Vande Bharat & Vande Bharat Sleeper Trains List (2026)" />
+  <meta property="og:description" content="Searchable directory of all 70 Amrit Bharat Express, 6 Vande Bharat Sleeper, and 144 Vande Bharat Express trains across Indian Railways with coach positions and timetables." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://amritbharatexpress.com/trains.html" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS49G0BF3Z"></script>
   <script>
@@ -17,6 +23,38 @@
   <link rel="icon" href="images/amrit-bharat-express-favicon.png" type="image/x-icon" />
   <link rel="stylesheet" href="css/style-page.css" />
   <link rel="stylesheet" href="css/style-breadcrumb.css" />
+
+  <!-- Structured Data: BreadcrumbList & ItemList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://amritbharatexpress.com/index.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "All Trains",
+            "item": "https://amritbharatexpress.com/trains.html"
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "All Amrit Bharat, Vande Bharat & Vande Bharat Sleeper Trains List (2026)",
+        "url": "https://amritbharatexpress.com/trains.html",
+        "description": "Complete tabular directory of 70 Amrit Bharat Express, 6 Vande Bharat Sleeper, and 144 Vande Bharat Express trains across Indian Railways."
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -33,20 +71,53 @@
 
     <div class="row">
       <div class="leftcolumn">
-        <!-- Section 1: Amrit Bharat Express Trains -->
-        <article class="card1 editorial-section" id="amrit-bharat-list">
-          <h1>Complete List of Amrit Bharat Express Trains in India</h1>
+        <!-- Directory Overview & Instant Table Filter Card -->
+        <article class="card1 editorial-section">
+          <h1>Complete Directory of Amrit Bharat, Vande Bharat &amp; Vande Bharat Sleeper Trains (2026)</h1>
           <p>
-            Below is the updated directory of all <strong>70 Amrit Bharat Express trains</strong> across Indian Railways. Click any train below to view its station-by-station timetable, distance, halt durations, Coach position & layout and ticket booking rules.
+            Browse all <strong>220 listed Indian Railways services</strong> across <strong>Amrit Bharat Express (70)</strong>, <strong>Vande Bharat Sleeper Express (6)</strong>, and <strong>Vande Bharat Express (144)</strong>. Filter instantly by train number or station name below, or click any train to view its coach position SVG, running days, and station timetable.
           </p>
-          <p style="margin: 12px 0;">
-            <strong>Jump to:</strong>
-            <a href="#amrit-bharat-list">Amrit Bharat Express (70)</a> |
-            <a href="#vande-bharat-sleeper-list">Vande Bharat Sleeper (8)</a> |
+
+          <div style="margin: 14px 0 10px;">
+            <input type="text" id="table-filter-input" aria-label="Filter trains in directory tables"
+                   placeholder="Filter tables by Train No. (e.g. 27575, 21906) or Station Name..."
+                   style="width: 100%; padding: 11px 16px; font-size: 15px; border: 2px solid #005577; border-radius: 999px; outline: none;">
+            <div id="table-filter-status" style="font-size: 0.85rem; color: #475569; margin-top: 6px;">
+              Showing all <strong>220</strong> trains across 3 categories.
+            </div>
+          </div>
+
+          <nav class="quick-jump" aria-label="Jump to Train Category">
+            <span class="quick-jump-label">Jump to:</span>
+            <a href="#amrit-bharat-list">Amrit Bharat Express (70)</a>
+            <a href="#vande-bharat-sleeper-list">Vande Bharat Sleeper (6)</a>
             <a href="#vande-bharat-list">Vande Bharat Express (144)</a>
+            <a href="index.html">Card Search View &rarr;</a>
+          </nav>
+        </article>
+
+        <!-- In-Content Ad Slot (Before First Table) -->
+        <div class="ad-card">
+          <!-- amritbharatarticle -->
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-8224820214533560"
+               data-ad-slot="2692842019"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+          </script>
+        </div>
+
+        <!-- Section 1: Amrit Bharat Express Trains -->
+        <section class="card1 editorial-section" id="amrit-bharat-list">
+          <h2>Amrit Bharat Express Train List (<span class="section-count" data-total="70">70</span> Services)</h2>
+          <p>
+            Non-AC LHB push-pull superfast trains powered by dual locomotives at both ends. Click any train below to open its station timetable, halt durations, 22-coach position layout, and booking rules.
           </p>
           <div class="table-responsive">
-            <table id="timetable">
+            <table id="amrit-bharat-table" class="directory-table">
               <thead>
                 <tr>
                   <th>S.No.</th>
@@ -128,22 +199,35 @@
               </tbody>
             </table>
           </div>
-        </article>
+        </section>
+
+        <!-- In-Content Ad Slot (Between Amrit Bharat & Vande Bharat Sleeper) -->
+        <div class="ad-card">
+          <!-- amritbharatarticle -->
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-8224820214533560"
+               data-ad-slot="2692842019"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+          </script>
+        </div>
 
         <!-- Section 2: Vande Bharat Sleeper Trains -->
         <section class="card1 editorial-section" id="vande-bharat-sleeper-list">
-          <h2>Vande Bharat Sleeper Train List </h2>
+          <h2>Vande Bharat Sleeper Train List (<span class="section-count" data-total="6">6</span> Services)</h2>
           <p>
-            Indian Railways' flagship overnight air-conditioned semi-high-speed sleeper trains featuring 1st AC, 2nd AC, and 3rd AC sleeper coaches with modern ergonomic berths and bio-vacuum toilets.
+            Overnight air-conditioned semi-high-speed sleeper trainsets featuring 1st AC (1A), 2nd AC (2A), and 3rd AC (3A) coaches with distributed traction, automatic plug doors, and bio-vacuum toilets.
           </p>
           <div class="table-responsive">
-            <table id="timetable">
+            <table id="vande-bharat-sleeper-table" class="directory-table">
               <thead>
                 <tr>
                   <th>S.No.</th>
                   <th>Train No.</th>
                   <th>Vande Bharat Sleeper Train Name</th>
-                  
                 </tr>
               </thead>
               <tbody>
@@ -153,7 +237,6 @@
 				<tr><td>4</td><td>27652</td><td><a href="trains/27652-smvt-bengaluru-mumbai-csmt-vande-bharat-sleeper-express.html">SMVT Bengaluru - Mumbai CSMT Vande Bharat Sleeper Express</a></td></tr>
 				<tr><td>5</td><td>27421</td><td><a href="trains/27421-varanasi-new-delhi-vande-bharat-sleeper-express.html">Varanasi - New Delhi Vande Bharat Sleeper Express</a></td></tr>
 				<tr><td>6</td><td>27422</td><td><a href="trains/27422-new-delhi-varanasi-vande-bharat-sleeper-express.html">New Delhi - Varanasi Vande Bharat Sleeper Express</a></td></tr>
-				
               </tbody>
             </table>
           </div>
@@ -161,12 +244,12 @@
 
         <!-- Section 3: Vande Bharat Express (Chair Car) Trains -->
         <section class="card1 editorial-section" id="vande-bharat-list">
-          <h2>Vande Bharat Express Train List (144 Services)</h2>
+          <h2>Vande Bharat Express Train List (<span class="section-count" data-total="144">144</span> Services)</h2>
           <p>
-            Complete directory of semi-high-speed day-intercity Vande Bharat Express (AC Chair Car &amp; Executive Chair Car) services operating across Indian Railways zones.
+            Semi-high-speed day-intercity Vande Bharat Express (AC Chair Car &amp; Executive Chair Car) services operating across Indian Railways zones.
           </p>
           <div class="table-responsive">
-            <table id="vande-bharat-table">
+            <table id="vande-bharat-table" class="directory-table">
               <thead>
                 <tr>
                   <th>S.No.</th>
@@ -188,22 +271,34 @@
           <h3>Directory Summary</h3>
           <ul class="sidebar-list">
             <li><b>Amrit Bharat Express:</b> 70 Services</li>
-            <li><b>Vande Bharat Sleeper:</b> 8 Services</li>
+            <li><b>Vande Bharat Sleeper:</b> 6 Services</li>
             <li><b>Vande Bharat Express:</b> 144 Services</li>
-            <li><b>Total Listed Trains:</b> 222 Services</li>
+            <li><b>Total Listed Trains:</b> 220 Services</li>
           </ul>
         </div>
 
         <div class="card1">
           <h3>Quick Navigation</h3>
           <ul class="sidebar-list">
-            <li><a href="#amrit-bharat-list">Amrit Bharat Express List</a></li>
-            <li><a href="#vande-bharat-sleeper-list">Vande Bharat Sleeper List</a></li>
-            <li><a href="#vande-bharat-list">Vande Bharat Express List</a></li>
+            <li><a href="#amrit-bharat-list">Amrit Bharat Express List (70)</a></li>
+            <li><a href="#vande-bharat-sleeper-list">Vande Bharat Sleeper List (6)</a></li>
+            <li><a href="#vande-bharat-list">Vande Bharat Express List (144)</a></li>
             <li><a href="index.html">Search Trains on Home Page</a></li>
             <li><a href="about.html">About AmritBharatExpress.com</a></li>
             <li><a href="contact.html">Report a Timetable Update</a></li>
           </ul>
+        </div>
+
+        <!-- Sticky Desktop Sidebar Ad Card -->
+        <div class="ad-card sticky-sidebar-ad desktop-only-ad">
+          <!-- amritbharatside -->
+          <ins class="adsbygoogle"
+               style="display:inline-block;width:300px;height:600px"
+               data-ad-client="ca-pub-8224820214533560"
+               data-ad-slot="5244807563"></ins>
+          <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+          </script>
         </div>
       </aside>
     </div>
@@ -221,5 +316,54 @@
     </p>
     <p style="margin-top: 8px; font-size: 0.82rem; color: #94a3b8;">&copy; 2026 AmritBharatExpress.com. All rights reserved.</p>
   </footer>
+
+  <script>
+    (function () {
+      const input = document.getElementById("table-filter-input");
+      const status = document.getElementById("table-filter-status");
+      const sections = [
+        { sectionId: "amrit-bharat-list", tableId: "amrit-bharat-table" },
+        { sectionId: "vande-bharat-sleeper-list", tableId: "vande-bharat-sleeper-table" },
+        { sectionId: "vande-bharat-list", tableId: "vande-bharat-table" }
+      ];
+
+      if (!input) return;
+
+      input.addEventListener("input", function () {
+        const q = input.value.toLowerCase().trim();
+        let totalVisible = 0;
+
+        sections.forEach(item => {
+          const section = document.getElementById(item.sectionId);
+          const table = document.getElementById(item.tableId);
+          if (!section || !table) return;
+
+          const rows = table.querySelectorAll("tbody tr");
+          const countEl = section.querySelector(".section-count");
+          let visibleInSection = 0;
+
+          rows.forEach(row => {
+            const text = row.textContent.toLowerCase();
+            const match = !q || text.includes(q);
+            row.style.display = match ? "" : "none";
+            if (match) visibleInSection++;
+          });
+
+          totalVisible += visibleInSection;
+          if (countEl) {
+            const origTotal = countEl.getAttribute("data-total");
+            countEl.textContent = q ? `${visibleInSection} of ${origTotal}` : origTotal;
+          }
+          section.style.display = (q && visibleInSection === 0) ? "none" : "";
+        });
+
+        if (status) {
+          status.innerHTML = q
+            ? `Showing <strong>${totalVisible}</strong> matching trains for "<strong>${input.value.trim()}</strong>"`
+            : `Showing all <strong>220</strong> trains across 3 categories.`;
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

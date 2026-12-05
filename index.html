@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Check the latest Amrit Bharat Express train routes, schedules, timetables, coach positions, and stops across India." />
+  <meta name="description" content="Explore Indian Railways train routes, coach position layouts, timetables, running days, and station halts for Amrit Bharat Express, Vande Bharat Sleeper, Vande Bharat Express, and major long-distance trains." />
+  <link rel="canonical" href="https://amritbharatexpress.com/index.html" />
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Amrit Bharat Express & Indian Railways Trains | Coach Positions, Routes & Timetables" />
+  <meta property="og:description" content="Search train numbers, routes, coach position layouts, running days, and station timetables across Amrit Bharat Express, Vande Bharat Sleeper, and Vande Bharat Express trains." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://amritbharatexpress.com/index.html" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS49G0BF3Z"></script>
   <script>
@@ -13,40 +19,171 @@
     gtag('config', 'G-FS49G0BF3Z');
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8224820214533560" crossorigin="anonymous"></script>
-  <title>Amrit Bharat Express | Routes, Timetables, Coach Layouts &amp; Travel Guides</title>
+  <title>Amrit Bharat Express &amp; Indian Railways Trains | Coach Positions, Routes &amp; Timetables</title>
   <link rel="icon" href="images/amrit-bharat-express-favicon.png" type="image/x-icon" />
   <link rel="stylesheet" href="css/style-main.css" />
   <link rel="stylesheet" href="css/style-card.css" />
+
+  <!-- Structured Data: WebSite & FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "AmritBharatExpress.com",
+        "url": "https://amritbharatexpress.com/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://amritbharatexpress.com/index.html?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find a train's coach position, running days, and timetable on AmritBharatExpress.com?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter the 5-digit train number (such as 27575, 27651, 27421, or 21906) or any boarding/destination station in the search box above, or filter by train category to open its dedicated coach layout and timetable page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which train categories are covered in the directory?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The directory covers Amrit Bharat Express, Vande Bharat Sleeper Express, and Vande Bharat Express services, with major long-distance reserved express trains being added continuously."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I check live running status and book reserved tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each train page provides direct links to Indian Railways' official National Train Enquiry System (NTES) for live running status and platform updates, and the IRCTC eTicketing portal for ticket reservations."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
   <header>
     <a href="index.html"><img src="images/amrit-bharat-express-logo.png" height="50" alt="Amrit Bharat Express Logo"></a>
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="trains.html">All Trains Table</a>
+      <a href="about.html">About</a>
+    </nav>
   </header>
 
-  <main>
-    <h1 style="text-align: center; color: #005577; margin: 20px 0 10px; font-size: 1.9rem;">Amrit Bharat Express Trains Directory (2026)</h1>
-    <p style="text-align: center; color: #475569; max-width: 720px; margin: 0 auto 20px; line-height: 1.6;">
-      Explore verified timetables, station halts, 22-coach push-pull rake layouts, route maps, and ticket booking rules for all operational Amrit Bharat Express services across Indian Railways.
+  <main class="hero-section">
+    <h1>Indian Railways Trains Directory: Coach Positions, Routes &amp; Timetables (2026)</h1>
+    <p class="hero-subtitle">
+      Search verified coach position layouts, weekly running days, complete station halts, and travel guides for <strong>Amrit Bharat Express</strong>, <strong>Vande Bharat Sleeper</strong>, <strong>Vande Bharat Express</strong>, and major long-distance trains across India.
     </p>
 
-    <div class="search-container" style="text-align: center; margin: 20px auto; max-width: 550px; padding: 0 15px;">
-      <input type="text" id="search-input" placeholder="Search Train No., Station, Amrit Bharat, or Vande Bharat..."
-             style="width: 100%; padding: 14px 22px; font-size: 16px; border: 2px solid #F28C28; border-radius: 30px; outline: none; box-shadow: 0 4px 12px rgba(0,0,0,0.08); box-sizing: border-box;">
+    <div class="search-container">
+      <div class="search-input-wrap">
+        <input type="text" id="search-input" aria-label="Search trains by number, name, or station"
+               placeholder="Search Train No. (e.g. 27575, 21906), Station, or Train Type...">
+        <button type="button" id="clear-search" class="clear-search-btn" aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by train category">
+        <button type="button" class="filter-pill active" data-category="ALL">All Trains</button>
+        <button type="button" class="filter-pill" data-category="Vande Bharat Sleeper">Vande Bharat Sleeper</button>
+        <button type="button" class="filter-pill" data-category="Amrit Bharat Express">Amrit Bharat Express</button>
+        <button type="button" class="filter-pill" data-category="Vande Bharat Express">Vande Bharat Express</button>
+      </div>
+
+      <div class="quick-hubs" aria-label="Popular Stations and Hubs">
+        <span>Popular Hubs:</span>
+        <button type="button" class="hub-chip" data-query="howrah">Howrah</button>
+        <button type="button" class="hub-chip" data-query="mumbai">Mumbai</button>
+        <button type="button" class="hub-chip" data-query="delhi">New Delhi</button>
+        <button type="button" class="hub-chip" data-query="bengaluru">Bengaluru</button>
+        <button type="button" class="hub-chip" data-query="varanasi">Varanasi</button>
+        <button type="button" class="hub-chip" data-query="patna">Patna</button>
+        <button type="button" class="hub-chip" data-query="kamakhya">Kamakhya</button>
+      </div>
     </div>
   </main>
 
   <div class="container">
+    <div class="results-meta" id="results-meta" aria-live="polite">
+      <span id="results-count">Loading trains...</span>
+      <a href="trains.html">View Complete Tabular List &rarr;</a>
+    </div>
+
     <div class="grid" id="trains-grid"></div>
 
-    <section style="background: #ffffff; border-radius: 14px; padding: 24px; margin-top: 35px; text-align: left; box-shadow: 0 2px 8px rgba(0,0,0,0.05); line-height: 1.68;">
-      <h2 style="text-align: left; font-size: 1.45rem; margin-top: 0;">About Indian Railways Amrit Bharat Express</h2>
+    <div class="load-more-wrap" id="load-more-wrap" style="display: none;">
+      <button type="button" id="load-more-btn" class="load-more-btn">Load More Trains</button>
+    </div>
+
+    <!-- Responsive Directory Ad Slot -->
+    <div class="ad-banner-wrap">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-8224820214533560"
+           data-ad-slot="2692842019"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+
+    <section class="editorial-card">
+      <h2>Train Categories Covered on AmritBharatExpress.com</h2>
       <p>
-        The <strong>Amrit Bharat Express</strong> is Indian Railways' flagship non-air-conditioned LHB superfast train series engineered for affordable, long-distance intercity travel. Powered by dual WAP-5 locomotives at both ends in a push-pull configuration, these trains achieve faster acceleration and deceleration at intermediate stations while eliminating jerks through semi-permanent couplers.
+        We maintain dedicated, easy-to-scan route and coach composition guides for India's modern long-distance and intercity train services, expanding steadily to cover all major reserved trains across Indian Railways:
       </p>
-      <p style="margin-top: 12px;">
-        Each rake provides cushioned 3-tier Sleeper Class berths and ergonomic General Seating (GS/GN) coaches fitted with individual mobile charging sockets, bottle holders, foldable snack tables, zero-discharge bio-toilets, and CCTV cameras. Browse the directory above or view the <a href="trains.html" style="color: #0b57d0; font-weight: 600;">complete tabular directory of all Amrit Bharat Express, Vande Bharat Sleeper, and Vande Bharat Express trains</a>.
+
+      <div class="category-grid">
+        <div class="category-box">
+          <h3>Vande Bharat Sleeper Express</h3>
+          <p>Overnight semi-high-speed AC trainsets featuring 1st AC (1A), AC 2-Tier (2A), and AC 3-Tier (3A) coaches, distributed traction, automatic plug doors, and onboard catering.</p>
+        </div>
+        <div class="category-box">
+          <h3>Amrit Bharat Express</h3>
+          <p>Non-AC LHB push-pull superfast trains powered by dual locomotives at both ends, offering affordable Sleeper Class (SL) and General Seating (GS) berths with jerk-free couplers.</p>
+        </div>
+        <div class="category-box">
+          <h3>Vande Bharat Express</h3>
+          <p>Day-time semi-high-speed Chair Car trainsets with Executive Class (EC) and AC Chair Car (CC) seating for rapid intercity corridor connectivity.</p>
+        </div>
+      </div>
+
+      <p style="margin-top: 14px;">
+        Looking for a full side-by-side table of every train number, launch date, and route link? Open the <a href="trains.html" style="font-weight: 600;">complete tabular directory of all trains</a>.
       </p>
+    </section>
+
+    <section class="editorial-card" id="home-faqs">
+      <h2>Frequently Asked Questions</h2>
+
+      <details class="faq-item">
+        <summary>How do I find a train's coach position, running days, and timetable on AmritBharatExpress.com?</summary>
+        <p>Enter the 5-digit train number (such as 27575, 27651, 27421, or 21906) or any boarding/destination station in the search box above, or filter by train category to open its dedicated coach layout and timetable page.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Which train categories are covered in the directory?</summary>
+        <p>The directory covers Amrit Bharat Express, Vande Bharat Sleeper Express, and Vande Bharat Express services, with major long-distance reserved express trains being added continuously.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Where can I check live running status and book reserved tickets?</summary>
+        <p>Each train page provides direct links to Indian Railways' official National Train Enquiry System (NTES) for live running status and platform updates, and the IRCTC eTicketing portal for ticket reservations.</p>
+      </details>
     </section>
   </div>
 

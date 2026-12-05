@@ -1,134 +1,363 @@
- :root {
-      --primary-color: #00aaff;
-      --bg-color: #f9fafc;
-      --card-bg: #fff;
-      --text-color: #222;
-      --border-radius: 20px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    
-	 html, body {
-      height: 100%;
-      margin: 0;
-    }
-	
-    body {
-      font-family: 'Segoe UI', sans-serif;
-      background-color: var(--bg-color);
-      color: var(--text-color);
-	  }
-
-    header {
-      background-color: var(--primary-color);      
-	  padding-left:20px;
-	  padding-top:5px;
-	  align-items: center;
-	  }
-
-    h2 {
-      text-align: center;
-      font-size: 2rem;
-      margin: 30px 0 20px;
-      color: #005577;
-    }
-	
-		
-    a {		
-      text-decoration: none;
-      color: var(--primary-color);
-    }	
-	
-	 main {
-	  flex: 1;
-      max-width: 800px;
-      margin: 30px auto;
-      padding: 0 20px;
-	  width: 100%;
-    }
-
-
-    main h2 {
-      text-align: center;
-      color: #005577;
-      margin-bottom: 20px;
-      font-size: 2rem;
-    }
-
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 0.9rem;
-      color: #888;
-      background-color: #f1f1f1;
-      border-top: 1px solid #ddd;
-    }
-	
-	
-	.ad {
-      border: 2px dashed #444;
-      padding: 10px;
-      background: #fafafa;
-      margin: 20px auto;
-      max-width: 400px;
-    }
-
-    .ad-fixed {
-  position: fixed;
-  right: 50px;
-  top: 100px;
-  width: 250px;
-  height: 250px;
-  background: #f0f0f0;
+:root {
+  --primary-color: #00aaff;
+  --brand-dark: #005577;
+  --bg-color: #f9fafc;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --muted-text: #475569;
+  --border-color: #e2e8f0;
+  --border-radius: 16px;
 }
 
-    /* Mobile Optimization */
-    @media (max-width: 1200px) {
-      header {
-        font-size: 1.5rem;
-      }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-      main h2 {
-        font-size: 1.4rem;
-      }
+html, body {
+  height: 100%;
+  margin: 0;
+}
 
-      .container {
-        padding: 0 15px 30px;
-      }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+}
 
-      .grid {
-        grid-template-columns: 1fr;
-      }
-	  
-	   .ad-fixed {
-    position: static;
-    width: 100%;
-    height: auto;
-    margin-top: 20px;
-  }
+header {
+  background-color: var(--primary-color);
+  padding: 8px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 
-      .calculator,
-      .ad {
-        width: 100%;
-        box-sizing: border-box;
-      }
-    }
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-nav a {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.65rem;
+  margin: 28px 0 16px;
+  color: var(--brand-dark);
+}
+
+a {
+  text-decoration: none;
+  color: #0b57d0;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 920px;
+  margin: 26px auto 12px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.hero-section {
+  text-align: center;
+}
+
+.hero-section h1 {
+  color: var(--brand-dark);
+  margin: 0 0 10px;
+  font-size: 1.95rem;
+  line-height: 1.28;
+}
+
+.hero-subtitle {
+  color: var(--muted-text);
+  max-width: 760px;
+  margin: 0 auto 20px;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+/* Search & Category Filter Controls */
+.search-container {
+  margin: 18px auto 14px;
+  max-width: 620px;
+}
+
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+#search-input {
+  width: 100%;
+  padding: 14px 44px 14px 22px;
+  font-size: 16px;
+  border: 2px solid #F28C28;
+  border-radius: 30px;
+  outline: none;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#search-input:focus {
+  border-color: var(--brand-dark);
+  box-shadow: 0 4px 16px rgba(0, 85, 119, 0.14);
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 14px;
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.clear-search-btn.visible {
+  display: inline-flex;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px auto 10px;
+}
+
+.filter-pill {
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  padding: 7px 15px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-pill:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.filter-pill.active {
+  background: var(--brand-dark);
+  color: #ffffff;
+  border-color: var(--brand-dark);
+}
+
+.quick-hubs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 10px auto 6px;
+  font-size: 0.84rem;
+  color: var(--muted-text);
+}
+
+.hub-chip {
+  background: #f1f5f9;
+  color: #005577;
+  border: 1px solid #dbeafe;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hub-chip:hover {
+  background: #e0f2fe;
+}
+
+.results-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 16px;
+  padding: 8px 14px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: var(--muted-text);
+}
+
+.results-meta strong {
+  color: #0f172a;
+}
+
+/* Load More Button */
+.load-more-wrap {
+  text-align: center;
+  margin: 26px 0 10px;
+}
+
+.load-more-btn {
+  background: var(--brand-dark);
+  color: #ffffff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 85, 119, 0.2);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.load-more-btn:hover {
+  background: #00415c;
+  transform: translateY(-1px);
+}
+
+/* Editorial & Category Overview Sections */
+.editorial-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 28px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  line-height: 1.68;
+}
+
+.editorial-card h2 {
+  text-align: left;
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.category-box {
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.category-box h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.category-box p {
+  font-size: 0.9rem;
+  color: #334155;
+  margin: 0;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+}
+
+.faq-item summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.faq-item p {
+  margin: 8px 0 0;
+  color: #334155;
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.ad-banner-wrap {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 24px auto 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  overflow: hidden;
+}
+
+.ad-label {
+  display: block;
+  font-size: 0.72rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
 
 .site-footer {
   background: #1e293b;
   color: #f8fafc;
   padding: 24px 16px;
   text-align: center;
-  margin-top: 30px;
+  margin-top: 34px;
   font-size: 0.9rem;
   line-height: 1.6;
 }
+
 .site-footer a {
   color: #93c5fd;
   margin: 0 8px;
+}
+
+@media (max-width: 720px) {
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.94rem;
+  }
+
+  .editorial-card {
+    padding: 18px;
+  }
 }

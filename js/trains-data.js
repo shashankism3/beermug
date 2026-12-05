@@ -1761,29 +1761,79 @@ const amritBharatTrains = [
         "link": "trains/27422-new-delhi-varanasi-vande-bharat-sleeper-express.html",
         "stations": "new delhi, delhi, ghaziabad, aligarh, kanpur central, prayagraj, varanasi, vande bharat sleeper"
     }
-];// Reusable function to render cards onto screen
-function displayTrains(trainsList) {
+];// Reusable function to render cards onto screen (supports pagination + filters)
+const PAGE_SIZE = 36;
+let activeCategory = "ALL";
+let currentQuery = "";
+let visibleLimit = PAGE_SIZE;
+
+function getBadgeColor(category) {
+    if (category === "Vande Bharat Sleeper") return "#0f766e";
+    if (category === "Vande Bharat Express") return "#1d4ed8";
+    if (category === "Amrit Bharat Express") return "#d97706";
+    return "#475569";
+}
+
+function getFilteredTrains() {
+    return amritBharatTrains.filter(train => {
+        const matchesCategory = activeCategory === "ALL" || train.category === activeCategory;
+        if (!matchesCategory) return false;
+        if (!currentQuery) return true;
+        return train.number.toLowerCase().includes(currentQuery) ||
+               train.name.toLowerCase().includes(currentQuery) ||
+               (train.category && train.category.toLowerCase().includes(currentQuery)) ||
+               (train.stations && train.stations.toLowerCase().includes(currentQuery));
+    });
+}
+
+function displayTrains(trainsList, limit = null) {
     const gridContainer = document.getElementById("trains-grid");
+    const resultsCount = document.getElementById("results-count");
+    const loadMoreWrap = document.getElementById("load-more-wrap");
+    const loadMoreBtn = document.getElementById("load-more-btn");
+
     if (!gridContainer) return;
-    
     gridContainer.innerHTML = "";
 
-    if (trainsList.length === 0) {
-        gridContainer.innerHTML = `<p style="grid-column: 1/-1; text-align: center; font-size: 1.2rem; color: #666; padding: 40px 0;">No matching trains found. Try searching another station or train number.</p>`;
+    const total = trainsList.length;
+    const sliceEnd = limit ? Math.min(limit, total) : total;
+    const itemsToRender = trainsList.slice(0, sliceEnd);
+
+    if (resultsCount) {
+        if (total === 0) {
+            resultsCount.innerHTML = `Showing <strong>0</strong> matching trains`;
+        } else {
+            const catLabel = activeCategory === "ALL" ? "all categories" : activeCategory;
+            resultsCount.innerHTML = `Showing <strong>${itemsToRender.length}</strong> of <strong>${total}</strong> trains (${catLabel})`;
+        }
+    }
+
+    if (loadMoreWrap && loadMoreBtn) {
+        if (limit && total > sliceEnd) {
+            const remaining = total - sliceEnd;
+            loadMoreWrap.style.display = "block";
+            loadMoreBtn.textContent = `Load More Trains (${remaining} remaining)`;
+        } else {
+            loadMoreWrap.style.display = "none";
+        }
+    }
+
+    if (total === 0) {
+        gridContainer.innerHTML = `<p style="grid-column: 1/-1; text-align: center; font-size: 1.1rem; color: #475569; padding: 36px 12px;">No matching trains found. Try searching another station, train number, or resetting the category filter.</p>`;
         return;
     }
 
-    trainsList.forEach(train => {
-        const badgeColor = train.category === "Vande Bharat Sleeper"
-            ? "#0f766e"
-            : (train.category === "Vande Bharat Express" ? "#1d4ed8" : "#d97706");
+    itemsToRender.forEach(train => {
+        const badgeColor = getBadgeColor(train.category);
         const cardHTML = `
             <a href="${train.link}">
                 <div class="card">
-                    <span style="display:inline-block;font-size:0.72rem;font-weight:700;color:#fff;background:${badgeColor};padding:2px 8px;border-radius:12px;margin-bottom:6px;">${train.category}</span>
-                    <h3>${train.number}</h3>
-                    <h4>${train.name}</h4>  
-                    <p>Inauguration: ${train.inauguration}</p>    
+                    <div>
+                        <span class="card-badge" style="background:${badgeColor};">${train.category}</span>
+                        <h3>${train.number}</h3>
+                        <h4>${train.name}</h4>
+                    </div>
+                    <p>Inauguration: ${train.inauguration}</p>
                 </div>
             </a>
         `;
@@ -1791,23 +1841,81 @@ function displayTrains(trainsList) {
     });
 }
 
+function refreshDirectory(resetLimit = true) {
+    if (resetLimit) {
+        visibleLimit = PAGE_SIZE;
+    }
+    const filtered = getFilteredTrains();
+    const useLimit = document.getElementById("load-more-wrap") ? visibleLimit : null;
+    displayTrains(filtered, useLimit);
+}
+
 // Global initialization function
 function initTrainEngine() {
-    displayTrains(amritBharatTrains);
-
     const searchBar = document.getElementById("search-input");
+    const clearBtn = document.getElementById("clear-search");
+    const filterContainer = document.getElementById("category-filters");
+    const loadMoreBtn = document.getElementById("load-more-btn");
+    const hubChips = document.querySelectorAll(".hub-chip");
+
+    // Support ?q= query parameter from SearchAction schema or external links
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialQ = urlParams.get("q");
+    if (initialQ && searchBar) {
+        searchBar.value = initialQ;
+        currentQuery = initialQ.toLowerCase().trim();
+        if (clearBtn) clearBtn.classList.add("visible");
+    }
+
+    refreshDirectory(true);
+
     if (searchBar) {
         searchBar.addEventListener("input", (e) => {
-            const query = e.target.value.toLowerCase().trim();
-            
-            const filteredTrains = amritBharatTrains.filter(train => {
-                return train.number.toLowerCase().includes(query) || 
-                       train.name.toLowerCase().includes(query) || 
-                       (train.category && train.category.toLowerCase().includes(query)) ||
-                       (train.stations && train.stations.toLowerCase().includes(query));
-            });
-            
-            displayTrains(filteredTrains);
+            currentQuery = e.target.value.toLowerCase().trim();
+            if (clearBtn) {
+                clearBtn.classList.toggle("visible", currentQuery.length > 0);
+            }
+            refreshDirectory(true);
+        });
+    }
+
+    if (clearBtn && searchBar) {
+        clearBtn.addEventListener("click", () => {
+            searchBar.value = "";
+            currentQuery = "";
+            clearBtn.classList.remove("visible");
+            refreshDirectory(true);
+            searchBar.focus();
+        });
+    }
+
+    if (filterContainer) {
+        filterContainer.addEventListener("click", (e) => {
+            const btn = e.target.closest(".filter-pill");
+            if (!btn) return;
+            filterContainer.querySelectorAll(".filter-pill").forEach(p => p.classList.remove("active"));
+            btn.classList.add("active");
+            activeCategory = btn.getAttribute("data-category") || "ALL";
+            refreshDirectory(true);
+        });
+    }
+
+    hubChips.forEach(chip => {
+        chip.addEventListener("click", () => {
+            const q = chip.getAttribute("data-query") || "";
+            if (searchBar) {
+                searchBar.value = q;
+                currentQuery = q.toLowerCase().trim();
+                if (clearBtn) clearBtn.classList.add("visible");
+            }
+            refreshDirectory(true);
+        });
+    });
+
+    if (loadMoreBtn) {
+        loadMoreBtn.addEventListener("click", () => {
+            visibleLimit += PAGE_SIZE;
+            refreshDirectory(false);
         });
     }
 }
