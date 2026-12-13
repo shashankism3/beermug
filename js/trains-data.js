@@ -325,7 +325,7 @@ const amritBharatTrains = [
         "number": "15133",
         "name": "Chhapra – Anand Vihar Terminal Amrit Bharat Express",
         "category": "Amrit Bharat Express",
-        "inauguration": "26 October 2025",
+        "inauguration": "29 September 2025",
         "link": "trains/15133-chhapra-anand-vihar-terminal-amrit-bharat-express.html",
         "stations": "siwan, deoria, gorakhpur, basti, gonda, lucknow, kanpur, delhi"
     },
@@ -451,18 +451,18 @@ const amritBharatTrains = [
     },
     {
         "number": "13435",
-        "name": "Gomti Nagar – Malda Town Amrit Bharat Express",
+        "name": "Malda Town - Gomti Nagar (Lucknow) Amrit Bharat Express",
         "category": "Amrit Bharat Express",
         "inauguration": "18 July 2025",
-        "link": "trains/13435-gomti-nagar-malda-town-amrit-bharat-express.html",
+        "link": "trains/13435-malda-town-gomti-nagar-amrit-bharat-express.html",
         "stations": "lucknow, barabanki, gonda, basti, gorakhpur, narkaatiaganj, raxaul, sitamarhi, darbhanga, samastipur, barauni, kiul, bhagalpur"
     },
     {
         "number": "13436",
-        "name": "Malda Town - Gomti Nagar Amrit Bharat Express",
+        "name": "Gomti Nagar (Lucknow) - Malda Town Amrit Bharat Express",
         "category": "Amrit Bharat Express",
         "inauguration": "18 July 2025",
-        "link": "trains/13436-malda-town-gomti-nagar-amrit-bharat-express.html",
+        "link": "trains/13436-gomti-nagar-malda-town-amrit-bharat-express.html",
         "stations": "bhagalpur, kiul, barauni, samastipur, darbhanga, sitamarhi, raxaul, narkatiaganj, gorakhpur, basti, gonda, barabanki, lucknow"
     },
     {
